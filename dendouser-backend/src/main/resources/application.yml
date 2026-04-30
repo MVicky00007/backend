@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/dendouser
+  jackson:
+    default-property-inclusion: non_null
+    serialization:
+      write-dates-as-timestamps: false
+
+app:
+  jwt:
+    secret: dendouserSecretKeyForJWTTokenGenerationAndValidation2024SuperSecureKey
+    expiration: 604800000  # 7 days in milliseconds
+  cors:
+    allowed-origins: "*"
+
+logging:
+  level:
+    com.dendouser: DEBUG
+    org.springframework.security: INFO

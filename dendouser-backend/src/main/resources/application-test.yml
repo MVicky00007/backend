@@ -1,0 +1,9 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/dendouser_test
+
+app:
+  jwt:
+    secret: testSecretKeyForJWTTokenGenerationAndValidationInTests2024
+    expiration: 3600000
